@@ -1,0 +1,11 @@
+@mixin flex-evenly-center {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+@mixin boton-primario($btn-bg-primario, $btn-txt-primario) {
+    background-color: $btn-bg-primario;
+    color: $btn-txt-primario;
+    padding: 0.5rem 1rem;
+}

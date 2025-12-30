@@ -1,0 +1,25 @@
+.carousel-img {
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(0.4);
+}
+
+.contenedor-texto-carousel {
+  position: relative;
+}
+
+.texto-carousel {
+  position: absolute;
+  color: white;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.barra-naranja {
+  width: 75px;
+  height: 5px;
+  background-color: orange;
+}/*# sourceMappingURL=main.css.map */
