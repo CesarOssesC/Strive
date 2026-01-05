@@ -23,3 +23,36 @@
     height: 5px;
     background-color: orange;
 }
+
+// carrusel con tarjetas
+
+.carrusel-tarjetas .carousel-item {
+    display: block;
+    margin-right: 0;
+    flex: 0 0 calc(100% / 3);
+}
+
+.card-carrusel {
+    color: black;
+}
+
+.card-carrusel:hover {
+    background-color: black;
+    color: aqua;
+}
+
+.controles-propios {
+    position: static;
+    width: 50px;
+    height: 50px;
+    background-color: orangered;
+    opacity: 1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.controles-propios:hover {
+    background-color: rgb(189, 53, 3);
+}
